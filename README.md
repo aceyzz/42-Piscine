@@ -1,4 +1,4 @@
-<img src="_git_utils/banner.png" alt="42 Specialization banner" style="width: 100%">
+<img src="assets/banner.svg" alt="42 Specialization banner" style="width: 100%">
 
 <br>
 
